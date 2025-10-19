@@ -1,0 +1,8 @@
+npx tsc --version
+npm install -g typescript
+tsc --init
+tsc hello.ts
+for js node hello.js 
+npm install ts-node
+npx ts-node hello.ts 
+compling ts and executing js
